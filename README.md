@@ -1,6 +1,6 @@
 # Deterministic Strided Looping: Breaking the Compute–Accuracy Frontier in Recurrent-Depth Transformers
 
-[![DOI](https://img.shields.io/badge/Zenodo-DOI%2010.5281%2Fzenodo.XXXXXXX-blue)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://img.shields.io/badge/Zenodo-DOI%2010.5281%2Fzenodo.24637768-blue)](https://doi.org/10.5281/zenodo.24637768)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c.svg)](https://pytorch.org/)
 
@@ -45,14 +45,12 @@ Across both pointer chasing and TinyStories, full 3-pass looping stagnates into 
 
 ---
 
-## Repository Structure
-
-```text
-.
-├── experiments/
-│   ├── pointer_chasing_isocompute.py   # 3-seed iso-compute control + mechanistic diagnostics
-│   ├── mini_inkling_pointer.py         # 3-seed Mini-Inkling hybrid local/global experiments
-│   └── tinystories_lm.py               # TinyStories LM perplexity & throughput benchmark
-├── paper/
-│   └── main.tex                        # IEEEtran LaTeX manuscript source
-└── README.md
+@misc{sarwar2026stridedlooping,
+  author       = {Faheem Sarwar},
+  title        = {Deterministic Strided Looping: Breaking the Compute--Accuracy Frontier in Recurrent-Depth Transformers},
+  year         = {2026},
+  month        = nov,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24637768},
+  url          = {https://doi.org/10.5281/zenodo.24637768}
+}
